@@ -1,0 +1,27 @@
+{
+  "search_url": "https://www.naukri.com/java-full-stack-developer-jobs-in-india",
+  "additional_search_urls": [
+    "https://www.naukri.com/java-backend-developer-jobs-in-india",
+    "https://www.naukri.com/java-software-engineer-jobs-in-india"
+  ],
+  "additional_role_titles": [
+    "backend", "back-end", "back end", "software engineer", "software developer"
+  ],
+  "candidate_experience_years": 3,
+  "default_experience_years": 3,
+  "default_yes_no_answer": "Yes",
+  "minimum_job_experience_years": 3,
+  "required_title_groups": [
+    ["java"],
+    ["full stack", "fullstack", "full-stack"]
+  ],
+  "max_applications_per_run": null,
+  "max_search_pages": null,
+  "batch_size": 10,
+  "delay_seconds": 5,
+  "excluded_companies": ["Infosys"],
+  "answers": {
+    "How many years of experience do you have?": "3",
+    "How many years of total experience do you have?": "3"
+  }
+}
